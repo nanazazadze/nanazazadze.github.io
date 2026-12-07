@@ -4,7 +4,17 @@ A one-page personal website for Nana Zazadze: Georgian and English language teac
 
 ## Status
 
-Built and checked locally on desktop and phone sizes. Not yet published. The agreed host is GitHub Pages at `https://nanazazadze.github.io`.
+Live at https://nanazazadze.github.io, hosted free on GitHub Pages from the public repository `nanazazadze/nanazazadze.github.io` (branch `main`).
+
+## How to update the live site
+
+Edit the files, then commit and push to `main`. GitHub rebuilds the site within a minute or two.
+
+```bash
+git add -A
+git commit -m "Describe the change"
+git push
+```
 
 ## How it is organised
 
